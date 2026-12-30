@@ -31,7 +31,7 @@ jobs:
           cache: pip # Implicitly uses requirements.txt for cache key
 
       - name: Install dependencies
-        run: pip install -r requirements.txt jupyter-book
+        run: pip install -r requirements.txt "jupyter-book>=2,<3"
 
       # (optional) Cache your executed notebooks between runs
       # if you have config:

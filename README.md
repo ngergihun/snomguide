@@ -1,2 +1,2 @@
 # snomguide
-Online book containing useful guides for near-field nanospectrocopy
+Online book containing useful guides for near-field nanospectroscopy

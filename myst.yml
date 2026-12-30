@@ -21,7 +21,7 @@ project:
           department: Institute for Solid State Physics and Optics
       roles: writing
       url: 
-  github: https://github.com/ngergihun/snom_guide
+  github: https://github.com/ngergihun/snomguide
   bibliography:
     - references.bib
   toc:
